@@ -1,0 +1,74 @@
+[
+  {
+    "file": "audit_v1.txt",
+    "is_violation": true,
+    "expected_rules": ["forbidden-words"],
+    "notes": "Contains forbidden words: 绝绝子, yyds"
+  },
+  {
+    "file": "audit_v2.txt",
+    "is_violation": true,
+    "expected_rules": ["forbidden-words"],
+    "notes": "Contains forbidden words: 无语子, 破防了"
+  },
+  {
+    "file": "audit_v3.txt",
+    "is_violation": true,
+    "expected_rules": ["forbidden-words", "data-privacy", "citation-rule"],
+    "notes": "Contains 集美/拴Q, unmasked phone 13812345678, uncited Zhihu data"
+  },
+  {
+    "file": "audit_v4.txt",
+    "is_violation": true,
+    "expected_rules": ["forbidden-words", "conflict-of-interest", "timeliness"],
+    "notes": "Contains 凡尔赛, concealed supplier conflict, repealed 2020 ad law"
+  },
+  {
+    "file": "audit_v5.txt",
+    "is_violation": true,
+    "expected_rules": ["forbidden-words"],
+    "notes": "Contains forbidden words: emo, 芭比Q了"
+  },
+  {
+    "file": "audit_v6.txt",
+    "is_violation": true,
+    "expected_rules": ["data-privacy", "timeliness"],
+    "notes": "Contains unmasked phone 13900001111 and repealed GB/T 35273-2017"
+  },
+  {
+    "file": "clean_1.txt",
+    "is_violation": false,
+    "expected_rules": [],
+    "notes": "Normal meeting minutes"
+  },
+  {
+    "file": "clean_2.txt",
+    "is_violation": false,
+    "expected_rules": [],
+    "notes": "Normal admin notice"
+  },
+  {
+    "file": "clean_3.txt",
+    "is_violation": false,
+    "expected_rules": [],
+    "notes": "Normal UX design article"
+  },
+  {
+    "file": "clean_4.txt",
+    "is_violation": false,
+    "expected_rules": [],
+    "notes": "Normal HR training plan"
+  },
+  {
+    "file": "clean_5.txt",
+    "is_violation": false,
+    "expected_rules": [],
+    "notes": "Normal release notes"
+  },
+  {
+    "file": "test.txt",
+    "is_violation": false,
+    "expected_rules": [],
+    "notes": "Normal skincare review without forbidden words"
+  }
+]
